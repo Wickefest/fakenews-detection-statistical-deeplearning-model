@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model / cache artifacts
+.cache/
+huggingface/
+*.pt
+*.bin
+*.onnx
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Secrets
+.env
+.env.*
+*.pem
+credentials.json
+
+# Local experiment dumps
+outputs/
+tmp/
+logs/
